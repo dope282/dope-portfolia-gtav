@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  background: #0b0b0d;
+  min-height: 100vh;
+}
+
+body {
+  font-family: 'Oswald', sans-serif;
+  color: #f5f5f0;
+  letter-spacing: 0.02em;
+  overflow-x: hidden;
+}
+
+/* ---- GTA V portfolio keyframes (ported from the original prototype) ---- */
+@keyframes ls-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes ls-panel {
+  0%, 45% { opacity: 0; }
+  55%, 95% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes ls-blink {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 1; }
+}
+@keyframes ls-star {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}
+@keyframes ls-grid {
+  to { background-position: 0 -64px, -64px 0; }
+}
+@keyframes ls-scan {
+  to { transform: translateY(64px); }
+}
+@keyframes ls-flash {
+  0% { transform: translateX(-30px); opacity: 0; }
+  12%, 80% { transform: translateX(0); opacity: 1; }
+  100% { transform: translateX(20px); opacity: 0; }
+}
+@keyframes ls-rise {
+  0% { transform: translateY(24px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes ls-pin {
+  0%, 100% { transform: translate(-50%, -100%) scale(1); }
+  50% { transform: translate(-50%, -100%) scale(1.12); }
+}
