@@ -111,5 +111,5 @@ export const themes = {
 export const art = {
   loadingArt: [null, null],
   heroPortrait: '/portrait.jpg',
-  aboutPortrait: '/public/about.jpg',
+  aboutPortrait: '/about.jpg',
 }
